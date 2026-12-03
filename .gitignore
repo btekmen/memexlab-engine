@@ -17,3 +17,9 @@ venv/
 
 # mkdocs build output
 site/
+
+# Claude Code
+# Agent worktrees are created under .claude/worktrees/ — they are git worktrees,
+# not repository content. settings.local.json is a per-machine allowlist.
+.claude/worktrees/
+.claude/settings.local.json
